@@ -1,0 +1,23 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.portfolio-card:hover {
+    transform: scale(1.02);
+    transition: 0.2s ease;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
+}
+
+.chart-container {
+    position: relative;
+    height: 350px;
+    width: 100%;
+}
