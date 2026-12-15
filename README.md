@@ -43,7 +43,7 @@ pip install flask flask-sqlalchemy flask-login werkzeug sqlalchemy yfinance pand
 python main.py
 ```
 
-Open http://localhost:5000 and make an account. First run creates `instance/trading.db`. No migrations: if the schema changes, delete the file and start over. Back it up if you care about the data.
+Open http://localhost:5000 and make an account. First run creates `instance/trading.db`.
 
 `main.py` is the backend, training is in `buy_or_sell.ipynb`, weights are in `models/`, and the pages are in `templates/` and `static/`.
 
